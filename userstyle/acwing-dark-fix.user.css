@@ -1,0 +1,1434 @@
+/* ==UserStyle==
+@name           AcWing Dark Fix
+@namespace      local.acwing-dark-fix
+@version        1.0.3
+@description    Fix AcWing pages that remain bright when Dark Reader is enabled.
+@author         local
+@preprocessor   default
+==/UserStyle== */
+
+@-moz-document domain("acwing.com") {
+@media (prefers-color-scheme: dark) {
+:root {
+  color-scheme: dark;
+  --aw-bg: #0f1217;
+  --aw-bg-soft: #121820;
+  --aw-surface: #171d25;
+  --aw-surface-2: #1d2530;
+  --aw-surface-3: #24303d;
+  --aw-border: #334050;
+  --aw-border-soft: #283340;
+  --aw-text: #d8dee9;
+  --aw-text-strong: #eef3fb;
+  --aw-muted: #a9b3c1;
+  --aw-link: #82b7ff;
+  --aw-link-hover: #acd1ff;
+  --aw-highlight: #ff8a7a;
+  --aw-success: #22c55e;
+  --aw-warning: #facc15;
+  --aw-danger: #ef4444;
+  --aw-code-bg: rgba(0, 0, 0, 0.3);
+  --aw-code-text: #f8f8f2;
+  --aw-code-keyword: #ff79c6;
+  --aw-code-variable: #f8f8f2;
+  --aw-code-function: #50fa7b;
+  --aw-code-param: #f1fa8c;
+  --aw-code-string: #f1fa8c;
+  --aw-code-comment: #6272a4;
+  --aw-code-type: #8be9fd;
+  --aw-code-property: #66d9ef;
+  --aw-code-number: #bd93f9;
+  --aw-code-meta: #ffb86c;
+  --aw-code-selected-bg: #44475a;
+}
+
+:root,
+:root body {
+  background: var(--aw-bg) !important;
+  color: var(--aw-text) !important;
+}
+
+:root body {
+  background-color: var(--aw-bg) !important;
+}
+
+:root body,
+:root .base_body,
+:root .body_content,
+:root .container,
+:root .container-fluid,
+:root .row,
+:root .col-xs-1,
+:root .col-xs-2,
+:root .col-xs-3,
+:root .col-xs-4,
+:root .col-xs-5,
+:root .col-xs-6,
+:root .col-xs-7,
+:root .col-xs-8,
+:root .col-xs-9,
+:root .col-xs-10,
+:root .col-xs-11,
+:root .col-xs-12,
+:root .col-sm-1,
+:root .col-sm-2,
+:root .col-sm-3,
+:root .col-sm-4,
+:root .col-sm-5,
+:root .col-sm-6,
+:root .col-sm-7,
+:root .col-sm-8,
+:root .col-sm-9,
+:root .col-sm-10,
+:root .col-sm-11,
+:root .col-sm-12,
+:root .col-md-1,
+:root .col-md-2,
+:root .col-md-3,
+:root .col-md-4,
+:root .col-md-5,
+:root .col-md-6,
+:root .col-md-7,
+:root .col-md-8,
+:root .col-md-9,
+:root .col-md-10,
+:root .col-md-11,
+:root .col-md-12,
+:root .col-lg-1,
+:root .col-lg-2,
+:root .col-lg-3,
+:root .col-lg-4,
+:root .col-lg-5,
+:root .col-lg-6,
+:root .col-lg-7,
+:root .col-lg-8,
+:root .col-lg-9,
+:root .col-lg-10,
+:root .col-lg-11,
+:root .col-lg-12 {
+  background-color: transparent !important;
+}
+
+:root .panel,
+:root .panel-default,
+:root .panel-body,
+:root .well,
+:root .modal-content,
+:root .popover,
+:root .thumbnail,
+:root .list-group-item,
+:root .dropdown-menu,
+:root .news-rating-info-rating-module.horizontal {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+:root .panel {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28) !important;
+}
+
+:root .panel-default > .panel-heading,
+:root .panel-heading,
+:root .panel-footer,
+:root .popover-title,
+:root .modal-header,
+:root .modal-footer,
+:root .page-header,
+:root .breadcrumb {
+  background: var(--aw-surface-2) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+:root h1,
+:root h2,
+:root h3,
+:root h4,
+:root h5,
+:root h6,
+:root p,
+:root label,
+:root small,
+:root strong,
+:root td,
+:root th,
+:root li,
+:root dd,
+:root dt,
+:root .text-muted,
+:root .help-block {
+  color: inherit !important;
+}
+
+:root a,
+:root .btn-link,
+:root #show_algorithm_tags_btn {
+  color: var(--aw-link) !important;
+}
+
+:root a:hover,
+:root a:focus,
+:root .btn-link:hover,
+:root .btn-link:focus,
+:root #show_algorithm_tags_btn:hover {
+  color: var(--aw-link-hover) !important;
+}
+
+:root hr {
+  border-top-color: var(--aw-border-soft) !important;
+}
+
+:root .table,
+:root .table-responsive {
+  background: transparent !important;
+  color: var(--aw-text) !important;
+}
+
+:root .table > thead > tr > th,
+:root .table > tbody > tr > th,
+:root .table > tfoot > tr > th,
+:root .table > thead > tr > td,
+:root .table > tbody > tr > td,
+:root .table > tfoot > tr > td {
+  background-color: transparent !important;
+  border-top-color: var(--aw-border-soft) !important;
+  color: var(--aw-text) !important;
+}
+
+:root .table > thead > tr > th {
+  border-bottom-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+:root .table-striped > tbody > tr:nth-of-type(odd) {
+  background: #151b23 !important;
+}
+
+:root .table-striped > tbody > tr:nth-of-type(even) {
+  background: #111820 !important;
+}
+
+:root .table-hover > tbody > tr:hover,
+:root .table-striped > tbody > tr:hover {
+  background: var(--aw-surface-3) !important;
+}
+
+:root .form-control,
+:root input,
+:root textarea,
+:root select,
+:root .input-group-addon {
+  background-color: #101720 !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+  box-shadow: none !important;
+}
+
+:root .form-control:focus,
+:root input:focus,
+:root textarea:focus,
+:root select:focus {
+  background-color: #121b25 !important;
+  border-color: #5d8fd7 !important;
+  color: var(--aw-text-strong) !important;
+  box-shadow: 0 0 0 2px rgba(93, 143, 215, 0.25) !important;
+}
+
+:root input::placeholder,
+:root textarea::placeholder {
+  color: #7f8997 !important;
+}
+
+:root .btn-default,
+:root .btn-primary,
+:root .btn-success,
+:root .btn-info,
+:root .btn-warning,
+:root .btn-danger,
+:root .btn-link,
+:root button,
+:root input[type="button"],
+:root input[type="submit"] {
+  border-color: var(--aw-border) !important;
+}
+
+:root .btn-default,
+:root .btn-link {
+  background: var(--aw-surface-2) !important;
+  color: var(--aw-text) !important;
+}
+
+:root .btn-default:hover,
+:root .btn-default:focus,
+:root .btn-link:hover,
+:root .btn-link:focus {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+:root .navbar,
+:root .navbar-default,
+:root .navbar-fixed-top {
+  background: #111820 !important;
+  border-color: var(--aw-border-soft) !important;
+}
+
+:root .navbar-default .navbar-brand,
+:root .navbar-default .navbar-nav > li > a,
+:root .navbar-default .navbar-text,
+:root .navbar .dropdown-toggle {
+  color: var(--aw-text) !important;
+}
+
+:root .navbar-default .navbar-brand:hover,
+:root .navbar-default .navbar-nav > li > a:hover,
+:root .navbar-default .navbar-nav > li > a:focus,
+:root .navbar .dropdown-toggle:hover {
+  color: var(--aw-text-strong) !important;
+  background: var(--aw-surface-2) !important;
+}
+
+:root .navbar-default .navbar-nav > .active > a,
+:root .navbar-default .navbar-nav > .active > a:hover,
+:root .navbar-default .navbar-nav > .open > a,
+:root .navbar-default .navbar-nav > .open > a:hover {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+:root .dropdown-menu > li > a {
+  color: var(--aw-text) !important;
+}
+
+:root .dropdown-menu > li > a:hover,
+:root .dropdown-menu > li > a:focus {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+:root .pagination > li > a,
+:root .pagination > li > span,
+:root .pager li > a,
+:root .pager li > span {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-link) !important;
+}
+
+:root .pagination > .active > a,
+:root .pagination > .active > span,
+:root .pagination > li > a:hover,
+:root .pagination > li > span:hover,
+:root .pager li > a:hover,
+:root .pager li > span:hover {
+  background: var(--aw-surface-3) !important;
+  border-color: #5d8fd7 !important;
+  color: var(--aw-text-strong) !important;
+}
+
+:root .problem-algorithm-tag-field-item,
+:root .fs-se-problem-algorithm-tag-field-item,
+:root .tag,
+:root .badge {
+  background: #202a36 !important;
+  border-color: #3d4a5a !important;
+  color: var(--aw-text) !important;
+}
+
+:root .label.label-success,
+:root .label-success.round {
+  background: var(--aw-success) !important;
+  border-color: var(--aw-success) !important;
+  color: #f4fff8 !important;
+}
+
+:root .label.label-warning,
+:root .label-warning.round {
+  background: var(--aw-warning) !important;
+  border-color: var(--aw-warning) !important;
+  color: #171d25 !important;
+}
+
+:root .label.label-danger,
+:root .label-danger.round {
+  background: var(--aw-danger) !important;
+  border-color: var(--aw-danger) !important;
+  color: #fff7f7 !important;
+}
+
+:root span.es-search-highlight,
+:root .fs-search-engine-auto-complete-content-field-item > .es-search-highlight {
+  background: transparent !important;
+  color: var(--aw-highlight) !important;
+}
+
+:root .show-accepted-problems-btn {
+  color: var(--aw-muted) !important;
+}
+
+:root .show-accepted-problems-btn:hover {
+  color: var(--aw-text-strong) !important;
+}
+
+:root .fs-search-engine-info,
+:root .fs-search-engine-auto-complete {
+  background: var(--aw-surface) !important;
+  border: 1px solid var(--aw-border) !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35) !important;
+  color: var(--aw-text) !important;
+}
+
+:root .fs-search-engine-info-content-field-item,
+:root .fs-search-engine-info-hottest-content-field-item,
+:root .fs-search-engine-info-recommen-content-field-item,
+:root .fs-search-engine-auto-complete-content-field-item {
+  background: transparent !important;
+  color: var(--aw-text) !important;
+}
+
+:root .fs-search-engine-info-content-field-item {
+  background: #202a36 !important;
+}
+
+:root .fs-search-engine-info-content-field-item:hover,
+:root .fs-search-engine-info-hottest-content-field-item:hover,
+:root .fs-search-engine-info-recommen-content-field-item:hover,
+:root .fs-search-engine-auto-complete-content-field-item:hover,
+:root .fs-search-engine-auto-complete-content-field-item-active {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+:root .markdown-body,
+:root .martor-preview,
+:root .main-martor-preview,
+:root .comment-content,
+:root .file-comment-content,
+:root .discussion-comment,
+:root .solution-content,
+:root .problem-content,
+:root .problem-content-section,
+:root article,
+:root blockquote,
+:root pre,
+:root code {
+  background: var(--aw-surface) !important;
+  color: var(--aw-text) !important;
+  border-color: var(--aw-border) !important;
+}
+
+:root .markdown-body table tr,
+:root .markdown-body table td,
+:root .markdown-body table th {
+  background: transparent !important;
+  border-color: var(--aw-border-soft) !important;
+}
+
+:root .markdown-body table tr:nth-child(2n) {
+  background: #151b23 !important;
+}
+
+:root .markdown-body blockquote,
+:root blockquote {
+  background: #151b23 !important;
+  border-left-color: #526173 !important;
+  color: var(--aw-muted) !important;
+}
+
+:root pre,
+:root code,
+:root kbd,
+:root samp {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+:root pre,
+:root .markdown-body pre,
+:root .martor-preview pre,
+:root .main-martor-preview pre,
+:root .hljs {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03) !important;
+}
+
+:root pre code,
+:root .markdown-body pre code,
+:root .martor-preview pre code,
+:root .main-martor-preview pre code {
+  background: transparent !important;
+  border: 0 !important;
+  color: inherit !important;
+  padding: 0 !important;
+}
+
+:root :not(pre) > code {
+  background: rgba(0, 0, 0, 0.24) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 4px !important;
+  color: var(--aw-code-string) !important;
+  padding: 0.12em 0.36em !important;
+}
+
+:root pre::selection,
+:root code::selection,
+:root pre *::selection,
+:root code *::selection {
+  background: var(--aw-code-selected-bg) !important;
+  color: #ffffff !important;
+}
+
+:root .hljs-keyword,
+:root .hljs-selector-tag,
+:root .hljs-doctag,
+:root .hljs-name,
+:root .hljs-strong,
+:root .token.keyword,
+:root .token.important,
+:root .token.operator {
+  color: var(--aw-code-keyword) !important;
+}
+
+:root .hljs-title,
+:root .hljs-title.function_,
+:root .hljs-function,
+:root .token.function,
+:root .token.method {
+  color: var(--aw-code-function) !important;
+}
+
+:root .hljs-params,
+:root .token.parameter {
+  color: var(--aw-code-param) !important;
+}
+
+:root .hljs-string,
+:root .hljs-regexp,
+:root .hljs-addition,
+:root .token.string,
+:root .token.char,
+:root .token.regex,
+:root .token.inserted {
+  color: var(--aw-code-string) !important;
+}
+
+:root .hljs-comment,
+:root .hljs-quote,
+:root .token.comment,
+:root .token.prolog,
+:root .token.doctype,
+:root .token.cdata {
+  color: var(--aw-code-comment) !important;
+}
+
+:root .hljs-built_in,
+:root .hljs-type,
+:root .hljs-class .hljs-title,
+:root .token.class-name,
+:root .token.builtin,
+:root .token.boolean,
+:root .token.constant {
+  color: var(--aw-code-type) !important;
+}
+
+:root .hljs-attr,
+:root .hljs-attribute,
+:root .hljs-property,
+:root .token.property,
+:root .token.attr-name,
+:root .token.selector {
+  color: var(--aw-code-property) !important;
+}
+
+:root .hljs-number,
+:root .hljs-literal,
+:root .hljs-symbol,
+:root .hljs-bullet,
+:root .token.number,
+:root .token.symbol,
+:root .token.deleted {
+  color: var(--aw-code-number) !important;
+}
+
+:root .hljs-meta,
+:root .hljs-template-tag,
+:root .hljs-template-variable,
+:root .token.atrule,
+:root .token.attr-value,
+:root .token.punctuation {
+  color: var(--aw-code-meta) !important;
+}
+
+:root .hljs-variable,
+:root .hljs-subst,
+:root .token.variable {
+  color: var(--aw-code-variable) !important;
+}
+
+:root .ace_editor,
+:root .ace_scroller,
+:root .CodeMirror,
+:root .CodeMirror-scroll {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+}
+
+:root .ace_gutter,
+:root .CodeMirror-gutters {
+  background: rgba(0, 0, 0, 0.22) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: var(--aw-code-comment) !important;
+}
+
+:root .ace_marker-layer .ace_selection,
+:root .ace_marker-layer .ace_active-line,
+:root .ace_gutter-active-line,
+:root .CodeMirror-selected,
+:root .CodeMirror-focused .CodeMirror-selected {
+  background: var(--aw-code-selected-bg) !important;
+}
+
+:root .ace_cursor,
+:root .CodeMirror-cursor {
+  border-left-color: var(--aw-code-text) !important;
+}
+
+:root .ace_keyword,
+:root .ace_storage,
+:root .cm-keyword,
+:root .cm-operator {
+  color: var(--aw-code-keyword) !important;
+}
+
+:root .ace_string,
+:root .cm-string,
+:root .cm-string-2 {
+  color: var(--aw-code-string) !important;
+}
+
+:root .ace_comment,
+:root .cm-comment {
+  color: var(--aw-code-comment) !important;
+}
+
+:root .ace_constant.ace_numeric,
+:root .cm-number,
+:root .cm-atom {
+  color: var(--aw-code-number) !important;
+}
+
+:root .ace_support.ace_function,
+:root .ace_entity.ace_name.ace_function,
+:root .cm-def,
+:root .cm-variable-2,
+:root .cm-variable-3 {
+  color: var(--aw-code-function) !important;
+}
+
+:root .ace_support.ace_type,
+:root .ace_constant.ace_language,
+:root .cm-builtin,
+:root .cm-tag,
+:root .cm-link {
+  color: var(--aw-code-type) !important;
+}
+
+:root .ace_variable,
+:root .ace_identifier,
+:root .cm-variable {
+  color: var(--aw-code-variable) !important;
+}
+
+:root .ace_entity.ace_other.ace_attribute-name,
+:root .cm-property,
+:root .cm-attribute {
+  color: var(--aw-code-property) !important;
+}
+
+:root .ace_meta,
+:root .ace_preprocessor,
+:root .cm-meta,
+:root .cm-qualifier {
+  color: var(--aw-code-meta) !important;
+}
+
+:root .ace_tooltip,
+:root .tooltip-inner {
+  background: #101720 !important;
+  color: var(--aw-text-strong) !important;
+  border-color: var(--aw-border) !important;
+}
+
+:root .ui-widget-content,
+:root .ui-menu,
+:root .ui-state-default,
+:root .ui-widget-header {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+:root .ui-state-active,
+:root .ui-menu-item-wrapper:hover {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+:root .fs-gui-taskbar,
+:root .fs-gui-taskbar-body,
+:root .fs-gui-taskbar-begin-menu,
+:root .ac-chat-list,
+:root .ac-chat-list-body,
+:root .ac-chat-content,
+:root .ac-chat-content-message-body,
+:root .ac-chat-content-message-body-history,
+:root .ac-chat-content-message-body-edit-field {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+:root .ac-chat-list-body-item:hover,
+:root .ac-chat-list-body-item-menu,
+:root .ac-chat-content-message-body-history-message > .receive-text {
+  background: var(--aw-surface-2) !important;
+  color: var(--aw-text) !important;
+}
+
+:root ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+:root ::-webkit-scrollbar-track {
+  background: var(--aw-bg) !important;
+}
+
+:root ::-webkit-scrollbar-thumb {
+  background: #384555 !important;
+  border: 3px solid var(--aw-bg) !important;
+  border-radius: 10px;
+}
+
+:root ::-webkit-scrollbar-thumb:hover {
+  background: #4a5a6d !important;
+}
+
+}
+
+html:has(style.darkreader) {
+  color-scheme: dark;
+  --aw-bg: #0f1217;
+  --aw-bg-soft: #121820;
+  --aw-surface: #171d25;
+  --aw-surface-2: #1d2530;
+  --aw-surface-3: #24303d;
+  --aw-border: #334050;
+  --aw-border-soft: #283340;
+  --aw-text: #d8dee9;
+  --aw-text-strong: #eef3fb;
+  --aw-muted: #a9b3c1;
+  --aw-link: #82b7ff;
+  --aw-link-hover: #acd1ff;
+  --aw-highlight: #ff8a7a;
+  --aw-success: #22c55e;
+  --aw-warning: #facc15;
+  --aw-danger: #ef4444;
+  --aw-code-bg: rgba(0, 0, 0, 0.3);
+  --aw-code-text: #f8f8f2;
+  --aw-code-keyword: #ff79c6;
+  --aw-code-variable: #f8f8f2;
+  --aw-code-function: #50fa7b;
+  --aw-code-param: #f1fa8c;
+  --aw-code-string: #f1fa8c;
+  --aw-code-comment: #6272a4;
+  --aw-code-type: #8be9fd;
+  --aw-code-property: #66d9ef;
+  --aw-code-number: #bd93f9;
+  --aw-code-meta: #ffb86c;
+  --aw-code-selected-bg: #44475a;
+}
+
+html:has(style.darkreader),
+html:has(style.darkreader) body {
+  background: var(--aw-bg) !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) body {
+  background-color: var(--aw-bg) !important;
+}
+
+html:has(style.darkreader) body,
+html:has(style.darkreader) .base_body,
+html:has(style.darkreader) .body_content,
+html:has(style.darkreader) .container,
+html:has(style.darkreader) .container-fluid,
+html:has(style.darkreader) .row,
+html:has(style.darkreader) .col-xs-1,
+html:has(style.darkreader) .col-xs-2,
+html:has(style.darkreader) .col-xs-3,
+html:has(style.darkreader) .col-xs-4,
+html:has(style.darkreader) .col-xs-5,
+html:has(style.darkreader) .col-xs-6,
+html:has(style.darkreader) .col-xs-7,
+html:has(style.darkreader) .col-xs-8,
+html:has(style.darkreader) .col-xs-9,
+html:has(style.darkreader) .col-xs-10,
+html:has(style.darkreader) .col-xs-11,
+html:has(style.darkreader) .col-xs-12,
+html:has(style.darkreader) .col-sm-1,
+html:has(style.darkreader) .col-sm-2,
+html:has(style.darkreader) .col-sm-3,
+html:has(style.darkreader) .col-sm-4,
+html:has(style.darkreader) .col-sm-5,
+html:has(style.darkreader) .col-sm-6,
+html:has(style.darkreader) .col-sm-7,
+html:has(style.darkreader) .col-sm-8,
+html:has(style.darkreader) .col-sm-9,
+html:has(style.darkreader) .col-sm-10,
+html:has(style.darkreader) .col-sm-11,
+html:has(style.darkreader) .col-sm-12,
+html:has(style.darkreader) .col-md-1,
+html:has(style.darkreader) .col-md-2,
+html:has(style.darkreader) .col-md-3,
+html:has(style.darkreader) .col-md-4,
+html:has(style.darkreader) .col-md-5,
+html:has(style.darkreader) .col-md-6,
+html:has(style.darkreader) .col-md-7,
+html:has(style.darkreader) .col-md-8,
+html:has(style.darkreader) .col-md-9,
+html:has(style.darkreader) .col-md-10,
+html:has(style.darkreader) .col-md-11,
+html:has(style.darkreader) .col-md-12,
+html:has(style.darkreader) .col-lg-1,
+html:has(style.darkreader) .col-lg-2,
+html:has(style.darkreader) .col-lg-3,
+html:has(style.darkreader) .col-lg-4,
+html:has(style.darkreader) .col-lg-5,
+html:has(style.darkreader) .col-lg-6,
+html:has(style.darkreader) .col-lg-7,
+html:has(style.darkreader) .col-lg-8,
+html:has(style.darkreader) .col-lg-9,
+html:has(style.darkreader) .col-lg-10,
+html:has(style.darkreader) .col-lg-11,
+html:has(style.darkreader) .col-lg-12 {
+  background-color: transparent !important;
+}
+
+html:has(style.darkreader) .panel,
+html:has(style.darkreader) .panel-default,
+html:has(style.darkreader) .panel-body,
+html:has(style.darkreader) .well,
+html:has(style.darkreader) .modal-content,
+html:has(style.darkreader) .popover,
+html:has(style.darkreader) .thumbnail,
+html:has(style.darkreader) .list-group-item,
+html:has(style.darkreader) .dropdown-menu,
+html:has(style.darkreader) .news-rating-info-rating-module.horizontal {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .panel {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28) !important;
+}
+
+html:has(style.darkreader) .panel-default > .panel-heading,
+html:has(style.darkreader) .panel-heading,
+html:has(style.darkreader) .panel-footer,
+html:has(style.darkreader) .popover-title,
+html:has(style.darkreader) .modal-header,
+html:has(style.darkreader) .modal-footer,
+html:has(style.darkreader) .page-header,
+html:has(style.darkreader) .breadcrumb {
+  background: var(--aw-surface-2) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) h1,
+html:has(style.darkreader) h2,
+html:has(style.darkreader) h3,
+html:has(style.darkreader) h4,
+html:has(style.darkreader) h5,
+html:has(style.darkreader) h6,
+html:has(style.darkreader) p,
+html:has(style.darkreader) label,
+html:has(style.darkreader) small,
+html:has(style.darkreader) strong,
+html:has(style.darkreader) td,
+html:has(style.darkreader) th,
+html:has(style.darkreader) li,
+html:has(style.darkreader) dd,
+html:has(style.darkreader) dt,
+html:has(style.darkreader) .text-muted,
+html:has(style.darkreader) .help-block {
+  color: inherit !important;
+}
+
+html:has(style.darkreader) a,
+html:has(style.darkreader) .btn-link,
+html:has(style.darkreader) #show_algorithm_tags_btn {
+  color: var(--aw-link) !important;
+}
+
+html:has(style.darkreader) a:hover,
+html:has(style.darkreader) a:focus,
+html:has(style.darkreader) .btn-link:hover,
+html:has(style.darkreader) .btn-link:focus,
+html:has(style.darkreader) #show_algorithm_tags_btn:hover {
+  color: var(--aw-link-hover) !important;
+}
+
+html:has(style.darkreader) hr {
+  border-top-color: var(--aw-border-soft) !important;
+}
+
+html:has(style.darkreader) .table,
+html:has(style.darkreader) .table-responsive {
+  background: transparent !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .table > thead > tr > th,
+html:has(style.darkreader) .table > tbody > tr > th,
+html:has(style.darkreader) .table > tfoot > tr > th,
+html:has(style.darkreader) .table > thead > tr > td,
+html:has(style.darkreader) .table > tbody > tr > td,
+html:has(style.darkreader) .table > tfoot > tr > td {
+  background-color: transparent !important;
+  border-top-color: var(--aw-border-soft) !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .table > thead > tr > th {
+  border-bottom-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) .table-striped > tbody > tr:nth-of-type(odd) {
+  background: #151b23 !important;
+}
+
+html:has(style.darkreader) .table-striped > tbody > tr:nth-of-type(even) {
+  background: #111820 !important;
+}
+
+html:has(style.darkreader) .table-hover > tbody > tr:hover,
+html:has(style.darkreader) .table-striped > tbody > tr:hover {
+  background: var(--aw-surface-3) !important;
+}
+
+html:has(style.darkreader) .form-control,
+html:has(style.darkreader) input,
+html:has(style.darkreader) textarea,
+html:has(style.darkreader) select,
+html:has(style.darkreader) .input-group-addon {
+  background-color: #101720 !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+  box-shadow: none !important;
+}
+
+html:has(style.darkreader) .form-control:focus,
+html:has(style.darkreader) input:focus,
+html:has(style.darkreader) textarea:focus,
+html:has(style.darkreader) select:focus {
+  background-color: #121b25 !important;
+  border-color: #5d8fd7 !important;
+  color: var(--aw-text-strong) !important;
+  box-shadow: 0 0 0 2px rgba(93, 143, 215, 0.25) !important;
+}
+
+html:has(style.darkreader) input::placeholder,
+html:has(style.darkreader) textarea::placeholder {
+  color: #7f8997 !important;
+}
+
+html:has(style.darkreader) .btn-default,
+html:has(style.darkreader) .btn-primary,
+html:has(style.darkreader) .btn-success,
+html:has(style.darkreader) .btn-info,
+html:has(style.darkreader) .btn-warning,
+html:has(style.darkreader) .btn-danger,
+html:has(style.darkreader) .btn-link,
+html:has(style.darkreader) button,
+html:has(style.darkreader) input[type="button"],
+html:has(style.darkreader) input[type="submit"] {
+  border-color: var(--aw-border) !important;
+}
+
+html:has(style.darkreader) .btn-default,
+html:has(style.darkreader) .btn-link {
+  background: var(--aw-surface-2) !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .btn-default:hover,
+html:has(style.darkreader) .btn-default:focus,
+html:has(style.darkreader) .btn-link:hover,
+html:has(style.darkreader) .btn-link:focus {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) .navbar,
+html:has(style.darkreader) .navbar-default,
+html:has(style.darkreader) .navbar-fixed-top {
+  background: #111820 !important;
+  border-color: var(--aw-border-soft) !important;
+}
+
+html:has(style.darkreader) .navbar-default .navbar-brand,
+html:has(style.darkreader) .navbar-default .navbar-nav > li > a,
+html:has(style.darkreader) .navbar-default .navbar-text,
+html:has(style.darkreader) .navbar .dropdown-toggle {
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .navbar-default .navbar-brand:hover,
+html:has(style.darkreader) .navbar-default .navbar-nav > li > a:hover,
+html:has(style.darkreader) .navbar-default .navbar-nav > li > a:focus,
+html:has(style.darkreader) .navbar .dropdown-toggle:hover {
+  color: var(--aw-text-strong) !important;
+  background: var(--aw-surface-2) !important;
+}
+
+html:has(style.darkreader) .navbar-default .navbar-nav > .active > a,
+html:has(style.darkreader) .navbar-default .navbar-nav > .active > a:hover,
+html:has(style.darkreader) .navbar-default .navbar-nav > .open > a,
+html:has(style.darkreader) .navbar-default .navbar-nav > .open > a:hover {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) .dropdown-menu > li > a {
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .dropdown-menu > li > a:hover,
+html:has(style.darkreader) .dropdown-menu > li > a:focus {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) .pagination > li > a,
+html:has(style.darkreader) .pagination > li > span,
+html:has(style.darkreader) .pager li > a,
+html:has(style.darkreader) .pager li > span {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-link) !important;
+}
+
+html:has(style.darkreader) .pagination > .active > a,
+html:has(style.darkreader) .pagination > .active > span,
+html:has(style.darkreader) .pagination > li > a:hover,
+html:has(style.darkreader) .pagination > li > span:hover,
+html:has(style.darkreader) .pager li > a:hover,
+html:has(style.darkreader) .pager li > span:hover {
+  background: var(--aw-surface-3) !important;
+  border-color: #5d8fd7 !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) .problem-algorithm-tag-field-item,
+html:has(style.darkreader) .fs-se-problem-algorithm-tag-field-item,
+html:has(style.darkreader) .tag,
+html:has(style.darkreader) .badge {
+  background: #202a36 !important;
+  border-color: #3d4a5a !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .label.label-success,
+html:has(style.darkreader) .label-success.round {
+  background: var(--aw-success) !important;
+  border-color: var(--aw-success) !important;
+  color: #f4fff8 !important;
+}
+
+html:has(style.darkreader) .label.label-warning,
+html:has(style.darkreader) .label-warning.round {
+  background: var(--aw-warning) !important;
+  border-color: var(--aw-warning) !important;
+  color: #171d25 !important;
+}
+
+html:has(style.darkreader) .label.label-danger,
+html:has(style.darkreader) .label-danger.round {
+  background: var(--aw-danger) !important;
+  border-color: var(--aw-danger) !important;
+  color: #fff7f7 !important;
+}
+
+html:has(style.darkreader) span.es-search-highlight,
+html:has(style.darkreader) .fs-search-engine-auto-complete-content-field-item > .es-search-highlight {
+  background: transparent !important;
+  color: var(--aw-highlight) !important;
+}
+
+html:has(style.darkreader) .show-accepted-problems-btn {
+  color: var(--aw-muted) !important;
+}
+
+html:has(style.darkreader) .show-accepted-problems-btn:hover {
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) .fs-search-engine-info,
+html:has(style.darkreader) .fs-search-engine-auto-complete {
+  background: var(--aw-surface) !important;
+  border: 1px solid var(--aw-border) !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35) !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .fs-search-engine-info-content-field-item,
+html:has(style.darkreader) .fs-search-engine-info-hottest-content-field-item,
+html:has(style.darkreader) .fs-search-engine-info-recommen-content-field-item,
+html:has(style.darkreader) .fs-search-engine-auto-complete-content-field-item {
+  background: transparent !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .fs-search-engine-info-content-field-item {
+  background: #202a36 !important;
+}
+
+html:has(style.darkreader) .fs-search-engine-info-content-field-item:hover,
+html:has(style.darkreader) .fs-search-engine-info-hottest-content-field-item:hover,
+html:has(style.darkreader) .fs-search-engine-info-recommen-content-field-item:hover,
+html:has(style.darkreader) .fs-search-engine-auto-complete-content-field-item:hover,
+html:has(style.darkreader) .fs-search-engine-auto-complete-content-field-item-active {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) .markdown-body,
+html:has(style.darkreader) .martor-preview,
+html:has(style.darkreader) .main-martor-preview,
+html:has(style.darkreader) .comment-content,
+html:has(style.darkreader) .file-comment-content,
+html:has(style.darkreader) .discussion-comment,
+html:has(style.darkreader) .solution-content,
+html:has(style.darkreader) .problem-content,
+html:has(style.darkreader) .problem-content-section,
+html:has(style.darkreader) article,
+html:has(style.darkreader) blockquote,
+html:has(style.darkreader) pre,
+html:has(style.darkreader) code {
+  background: var(--aw-surface) !important;
+  color: var(--aw-text) !important;
+  border-color: var(--aw-border) !important;
+}
+
+html:has(style.darkreader) .markdown-body table tr,
+html:has(style.darkreader) .markdown-body table td,
+html:has(style.darkreader) .markdown-body table th {
+  background: transparent !important;
+  border-color: var(--aw-border-soft) !important;
+}
+
+html:has(style.darkreader) .markdown-body table tr:nth-child(2n) {
+  background: #151b23 !important;
+}
+
+html:has(style.darkreader) .markdown-body blockquote,
+html:has(style.darkreader) blockquote {
+  background: #151b23 !important;
+  border-left-color: #526173 !important;
+  color: var(--aw-muted) !important;
+}
+
+html:has(style.darkreader) pre,
+html:has(style.darkreader) code,
+html:has(style.darkreader) kbd,
+html:has(style.darkreader) samp {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html:has(style.darkreader) pre,
+html:has(style.darkreader) .markdown-body pre,
+html:has(style.darkreader) .martor-preview pre,
+html:has(style.darkreader) .main-martor-preview pre,
+html:has(style.darkreader) .hljs {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03) !important;
+}
+
+html:has(style.darkreader) pre code,
+html:has(style.darkreader) .markdown-body pre code,
+html:has(style.darkreader) .martor-preview pre code,
+html:has(style.darkreader) .main-martor-preview pre code {
+  background: transparent !important;
+  border: 0 !important;
+  color: inherit !important;
+  padding: 0 !important;
+}
+
+html:has(style.darkreader) :not(pre) > code {
+  background: rgba(0, 0, 0, 0.24) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 4px !important;
+  color: var(--aw-code-string) !important;
+  padding: 0.12em 0.36em !important;
+}
+
+html:has(style.darkreader) pre::selection,
+html:has(style.darkreader) code::selection,
+html:has(style.darkreader) pre *::selection,
+html:has(style.darkreader) code *::selection {
+  background: var(--aw-code-selected-bg) !important;
+  color: #ffffff !important;
+}
+
+html:has(style.darkreader) .hljs-keyword,
+html:has(style.darkreader) .hljs-selector-tag,
+html:has(style.darkreader) .hljs-doctag,
+html:has(style.darkreader) .hljs-name,
+html:has(style.darkreader) .hljs-strong,
+html:has(style.darkreader) .token.keyword,
+html:has(style.darkreader) .token.important,
+html:has(style.darkreader) .token.operator {
+  color: var(--aw-code-keyword) !important;
+}
+
+html:has(style.darkreader) .hljs-title,
+html:has(style.darkreader) .hljs-title.function_,
+html:has(style.darkreader) .hljs-function,
+html:has(style.darkreader) .token.function,
+html:has(style.darkreader) .token.method {
+  color: var(--aw-code-function) !important;
+}
+
+html:has(style.darkreader) .hljs-params,
+html:has(style.darkreader) .token.parameter {
+  color: var(--aw-code-param) !important;
+}
+
+html:has(style.darkreader) .hljs-string,
+html:has(style.darkreader) .hljs-regexp,
+html:has(style.darkreader) .hljs-addition,
+html:has(style.darkreader) .token.string,
+html:has(style.darkreader) .token.char,
+html:has(style.darkreader) .token.regex,
+html:has(style.darkreader) .token.inserted {
+  color: var(--aw-code-string) !important;
+}
+
+html:has(style.darkreader) .hljs-comment,
+html:has(style.darkreader) .hljs-quote,
+html:has(style.darkreader) .token.comment,
+html:has(style.darkreader) .token.prolog,
+html:has(style.darkreader) .token.doctype,
+html:has(style.darkreader) .token.cdata {
+  color: var(--aw-code-comment) !important;
+}
+
+html:has(style.darkreader) .hljs-built_in,
+html:has(style.darkreader) .hljs-type,
+html:has(style.darkreader) .hljs-class .hljs-title,
+html:has(style.darkreader) .token.class-name,
+html:has(style.darkreader) .token.builtin,
+html:has(style.darkreader) .token.boolean,
+html:has(style.darkreader) .token.constant {
+  color: var(--aw-code-type) !important;
+}
+
+html:has(style.darkreader) .hljs-attr,
+html:has(style.darkreader) .hljs-attribute,
+html:has(style.darkreader) .hljs-property,
+html:has(style.darkreader) .token.property,
+html:has(style.darkreader) .token.attr-name,
+html:has(style.darkreader) .token.selector {
+  color: var(--aw-code-property) !important;
+}
+
+html:has(style.darkreader) .hljs-number,
+html:has(style.darkreader) .hljs-literal,
+html:has(style.darkreader) .hljs-symbol,
+html:has(style.darkreader) .hljs-bullet,
+html:has(style.darkreader) .token.number,
+html:has(style.darkreader) .token.symbol,
+html:has(style.darkreader) .token.deleted {
+  color: var(--aw-code-number) !important;
+}
+
+html:has(style.darkreader) .hljs-meta,
+html:has(style.darkreader) .hljs-template-tag,
+html:has(style.darkreader) .hljs-template-variable,
+html:has(style.darkreader) .token.atrule,
+html:has(style.darkreader) .token.attr-value,
+html:has(style.darkreader) .token.punctuation {
+  color: var(--aw-code-meta) !important;
+}
+
+html:has(style.darkreader) .hljs-variable,
+html:has(style.darkreader) .hljs-subst,
+html:has(style.darkreader) .token.variable {
+  color: var(--aw-code-variable) !important;
+}
+
+html:has(style.darkreader) .ace_editor,
+html:has(style.darkreader) .ace_scroller,
+html:has(style.darkreader) .CodeMirror,
+html:has(style.darkreader) .CodeMirror-scroll {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+}
+
+html:has(style.darkreader) .ace_gutter,
+html:has(style.darkreader) .CodeMirror-gutters {
+  background: rgba(0, 0, 0, 0.22) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: var(--aw-code-comment) !important;
+}
+
+html:has(style.darkreader) .ace_marker-layer .ace_selection,
+html:has(style.darkreader) .ace_marker-layer .ace_active-line,
+html:has(style.darkreader) .ace_gutter-active-line,
+html:has(style.darkreader) .CodeMirror-selected,
+html:has(style.darkreader) .CodeMirror-focused .CodeMirror-selected {
+  background: var(--aw-code-selected-bg) !important;
+}
+
+html:has(style.darkreader) .ace_cursor,
+html:has(style.darkreader) .CodeMirror-cursor {
+  border-left-color: var(--aw-code-text) !important;
+}
+
+html:has(style.darkreader) .ace_keyword,
+html:has(style.darkreader) .ace_storage,
+html:has(style.darkreader) .cm-keyword,
+html:has(style.darkreader) .cm-operator {
+  color: var(--aw-code-keyword) !important;
+}
+
+html:has(style.darkreader) .ace_string,
+html:has(style.darkreader) .cm-string,
+html:has(style.darkreader) .cm-string-2 {
+  color: var(--aw-code-string) !important;
+}
+
+html:has(style.darkreader) .ace_comment,
+html:has(style.darkreader) .cm-comment {
+  color: var(--aw-code-comment) !important;
+}
+
+html:has(style.darkreader) .ace_constant.ace_numeric,
+html:has(style.darkreader) .cm-number,
+html:has(style.darkreader) .cm-atom {
+  color: var(--aw-code-number) !important;
+}
+
+html:has(style.darkreader) .ace_support.ace_function,
+html:has(style.darkreader) .ace_entity.ace_name.ace_function,
+html:has(style.darkreader) .cm-def,
+html:has(style.darkreader) .cm-variable-2,
+html:has(style.darkreader) .cm-variable-3 {
+  color: var(--aw-code-function) !important;
+}
+
+html:has(style.darkreader) .ace_support.ace_type,
+html:has(style.darkreader) .ace_constant.ace_language,
+html:has(style.darkreader) .cm-builtin,
+html:has(style.darkreader) .cm-tag,
+html:has(style.darkreader) .cm-link {
+  color: var(--aw-code-type) !important;
+}
+
+html:has(style.darkreader) .ace_variable,
+html:has(style.darkreader) .ace_identifier,
+html:has(style.darkreader) .cm-variable {
+  color: var(--aw-code-variable) !important;
+}
+
+html:has(style.darkreader) .ace_entity.ace_other.ace_attribute-name,
+html:has(style.darkreader) .cm-property,
+html:has(style.darkreader) .cm-attribute {
+  color: var(--aw-code-property) !important;
+}
+
+html:has(style.darkreader) .ace_meta,
+html:has(style.darkreader) .ace_preprocessor,
+html:has(style.darkreader) .cm-meta,
+html:has(style.darkreader) .cm-qualifier {
+  color: var(--aw-code-meta) !important;
+}
+
+html:has(style.darkreader) .ace_tooltip,
+html:has(style.darkreader) .tooltip-inner {
+  background: #101720 !important;
+  color: var(--aw-text-strong) !important;
+  border-color: var(--aw-border) !important;
+}
+
+html:has(style.darkreader) .ui-widget-content,
+html:has(style.darkreader) .ui-menu,
+html:has(style.darkreader) .ui-state-default,
+html:has(style.darkreader) .ui-widget-header {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .ui-state-active,
+html:has(style.darkreader) .ui-menu-item-wrapper:hover {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html:has(style.darkreader) .fs-gui-taskbar,
+html:has(style.darkreader) .fs-gui-taskbar-body,
+html:has(style.darkreader) .fs-gui-taskbar-begin-menu,
+html:has(style.darkreader) .ac-chat-list,
+html:has(style.darkreader) .ac-chat-list-body,
+html:has(style.darkreader) .ac-chat-content,
+html:has(style.darkreader) .ac-chat-content-message-body,
+html:has(style.darkreader) .ac-chat-content-message-body-history,
+html:has(style.darkreader) .ac-chat-content-message-body-edit-field {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) .ac-chat-list-body-item:hover,
+html:has(style.darkreader) .ac-chat-list-body-item-menu,
+html:has(style.darkreader) .ac-chat-content-message-body-history-message > .receive-text {
+  background: var(--aw-surface-2) !important;
+  color: var(--aw-text) !important;
+}
+
+html:has(style.darkreader) ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+html:has(style.darkreader) ::-webkit-scrollbar-track {
+  background: var(--aw-bg) !important;
+}
+
+html:has(style.darkreader) ::-webkit-scrollbar-thumb {
+  background: #384555 !important;
+  border: 3px solid var(--aw-bg) !important;
+  border-radius: 10px;
+}
+
+html:has(style.darkreader) ::-webkit-scrollbar-thumb:hover {
+  background: #4a5a6d !important;
+}
+
+}

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AcWing Dark Fix",
+  "short_name": "AcWing Dark",
+  "version": "1.0.3",
+  "description": "Fix AcWing pages that remain bright when Dark Reader is enabled.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.acwing.com/*",
+        "http://www.acwing.com/*"
+      ],
+      "css": [
+        "acwing-dark-fix.css"
+      ],
+      "js": [
+        "acwing-dark-fix.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

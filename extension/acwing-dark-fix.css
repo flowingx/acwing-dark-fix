@@ -1,0 +1,709 @@
+html.acwing-dark-fix-enabled {
+  color-scheme: dark;
+  --aw-bg: #0f1217;
+  --aw-bg-soft: #121820;
+  --aw-surface: #171d25;
+  --aw-surface-2: #1d2530;
+  --aw-surface-3: #24303d;
+  --aw-border: #334050;
+  --aw-border-soft: #283340;
+  --aw-text: #d8dee9;
+  --aw-text-strong: #eef3fb;
+  --aw-muted: #a9b3c1;
+  --aw-link: #82b7ff;
+  --aw-link-hover: #acd1ff;
+  --aw-highlight: #ff8a7a;
+  --aw-success: #22c55e;
+  --aw-warning: #facc15;
+  --aw-danger: #ef4444;
+  --aw-code-bg: rgba(0, 0, 0, 0.3);
+  --aw-code-text: #f8f8f2;
+  --aw-code-keyword: #ff79c6;
+  --aw-code-variable: #f8f8f2;
+  --aw-code-function: #50fa7b;
+  --aw-code-param: #f1fa8c;
+  --aw-code-string: #f1fa8c;
+  --aw-code-comment: #6272a4;
+  --aw-code-type: #8be9fd;
+  --aw-code-property: #66d9ef;
+  --aw-code-number: #bd93f9;
+  --aw-code-meta: #ffb86c;
+  --aw-code-selected-bg: #44475a;
+}
+
+html.acwing-dark-fix-enabled,
+html.acwing-dark-fix-enabled body {
+  background: var(--aw-bg) !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled body {
+  background-color: var(--aw-bg) !important;
+}
+
+html.acwing-dark-fix-enabled body,
+html.acwing-dark-fix-enabled .base_body,
+html.acwing-dark-fix-enabled .body_content,
+html.acwing-dark-fix-enabled .container,
+html.acwing-dark-fix-enabled .container-fluid,
+html.acwing-dark-fix-enabled .row,
+html.acwing-dark-fix-enabled .col-xs-1,
+html.acwing-dark-fix-enabled .col-xs-2,
+html.acwing-dark-fix-enabled .col-xs-3,
+html.acwing-dark-fix-enabled .col-xs-4,
+html.acwing-dark-fix-enabled .col-xs-5,
+html.acwing-dark-fix-enabled .col-xs-6,
+html.acwing-dark-fix-enabled .col-xs-7,
+html.acwing-dark-fix-enabled .col-xs-8,
+html.acwing-dark-fix-enabled .col-xs-9,
+html.acwing-dark-fix-enabled .col-xs-10,
+html.acwing-dark-fix-enabled .col-xs-11,
+html.acwing-dark-fix-enabled .col-xs-12,
+html.acwing-dark-fix-enabled .col-sm-1,
+html.acwing-dark-fix-enabled .col-sm-2,
+html.acwing-dark-fix-enabled .col-sm-3,
+html.acwing-dark-fix-enabled .col-sm-4,
+html.acwing-dark-fix-enabled .col-sm-5,
+html.acwing-dark-fix-enabled .col-sm-6,
+html.acwing-dark-fix-enabled .col-sm-7,
+html.acwing-dark-fix-enabled .col-sm-8,
+html.acwing-dark-fix-enabled .col-sm-9,
+html.acwing-dark-fix-enabled .col-sm-10,
+html.acwing-dark-fix-enabled .col-sm-11,
+html.acwing-dark-fix-enabled .col-sm-12,
+html.acwing-dark-fix-enabled .col-md-1,
+html.acwing-dark-fix-enabled .col-md-2,
+html.acwing-dark-fix-enabled .col-md-3,
+html.acwing-dark-fix-enabled .col-md-4,
+html.acwing-dark-fix-enabled .col-md-5,
+html.acwing-dark-fix-enabled .col-md-6,
+html.acwing-dark-fix-enabled .col-md-7,
+html.acwing-dark-fix-enabled .col-md-8,
+html.acwing-dark-fix-enabled .col-md-9,
+html.acwing-dark-fix-enabled .col-md-10,
+html.acwing-dark-fix-enabled .col-md-11,
+html.acwing-dark-fix-enabled .col-md-12,
+html.acwing-dark-fix-enabled .col-lg-1,
+html.acwing-dark-fix-enabled .col-lg-2,
+html.acwing-dark-fix-enabled .col-lg-3,
+html.acwing-dark-fix-enabled .col-lg-4,
+html.acwing-dark-fix-enabled .col-lg-5,
+html.acwing-dark-fix-enabled .col-lg-6,
+html.acwing-dark-fix-enabled .col-lg-7,
+html.acwing-dark-fix-enabled .col-lg-8,
+html.acwing-dark-fix-enabled .col-lg-9,
+html.acwing-dark-fix-enabled .col-lg-10,
+html.acwing-dark-fix-enabled .col-lg-11,
+html.acwing-dark-fix-enabled .col-lg-12 {
+  background-color: transparent !important;
+}
+
+html.acwing-dark-fix-enabled .panel,
+html.acwing-dark-fix-enabled .panel-default,
+html.acwing-dark-fix-enabled .panel-body,
+html.acwing-dark-fix-enabled .well,
+html.acwing-dark-fix-enabled .modal-content,
+html.acwing-dark-fix-enabled .popover,
+html.acwing-dark-fix-enabled .thumbnail,
+html.acwing-dark-fix-enabled .list-group-item,
+html.acwing-dark-fix-enabled .dropdown-menu,
+html.acwing-dark-fix-enabled .news-rating-info-rating-module.horizontal {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .panel {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28) !important;
+}
+
+html.acwing-dark-fix-enabled .panel-default > .panel-heading,
+html.acwing-dark-fix-enabled .panel-heading,
+html.acwing-dark-fix-enabled .panel-footer,
+html.acwing-dark-fix-enabled .popover-title,
+html.acwing-dark-fix-enabled .modal-header,
+html.acwing-dark-fix-enabled .modal-footer,
+html.acwing-dark-fix-enabled .page-header,
+html.acwing-dark-fix-enabled .breadcrumb {
+  background: var(--aw-surface-2) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled h1,
+html.acwing-dark-fix-enabled h2,
+html.acwing-dark-fix-enabled h3,
+html.acwing-dark-fix-enabled h4,
+html.acwing-dark-fix-enabled h5,
+html.acwing-dark-fix-enabled h6,
+html.acwing-dark-fix-enabled p,
+html.acwing-dark-fix-enabled label,
+html.acwing-dark-fix-enabled small,
+html.acwing-dark-fix-enabled strong,
+html.acwing-dark-fix-enabled td,
+html.acwing-dark-fix-enabled th,
+html.acwing-dark-fix-enabled li,
+html.acwing-dark-fix-enabled dd,
+html.acwing-dark-fix-enabled dt,
+html.acwing-dark-fix-enabled .text-muted,
+html.acwing-dark-fix-enabled .help-block {
+  color: inherit !important;
+}
+
+html.acwing-dark-fix-enabled a,
+html.acwing-dark-fix-enabled .btn-link,
+html.acwing-dark-fix-enabled #show_algorithm_tags_btn {
+  color: var(--aw-link) !important;
+}
+
+html.acwing-dark-fix-enabled a:hover,
+html.acwing-dark-fix-enabled a:focus,
+html.acwing-dark-fix-enabled .btn-link:hover,
+html.acwing-dark-fix-enabled .btn-link:focus,
+html.acwing-dark-fix-enabled #show_algorithm_tags_btn:hover {
+  color: var(--aw-link-hover) !important;
+}
+
+html.acwing-dark-fix-enabled hr {
+  border-top-color: var(--aw-border-soft) !important;
+}
+
+html.acwing-dark-fix-enabled .table,
+html.acwing-dark-fix-enabled .table-responsive {
+  background: transparent !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .table > thead > tr > th,
+html.acwing-dark-fix-enabled .table > tbody > tr > th,
+html.acwing-dark-fix-enabled .table > tfoot > tr > th,
+html.acwing-dark-fix-enabled .table > thead > tr > td,
+html.acwing-dark-fix-enabled .table > tbody > tr > td,
+html.acwing-dark-fix-enabled .table > tfoot > tr > td {
+  background-color: transparent !important;
+  border-top-color: var(--aw-border-soft) !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .table > thead > tr > th {
+  border-bottom-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled .table-striped > tbody > tr:nth-of-type(odd) {
+  background: #151b23 !important;
+}
+
+html.acwing-dark-fix-enabled .table-striped > tbody > tr:nth-of-type(even) {
+  background: #111820 !important;
+}
+
+html.acwing-dark-fix-enabled .table-hover > tbody > tr:hover,
+html.acwing-dark-fix-enabled .table-striped > tbody > tr:hover {
+  background: var(--aw-surface-3) !important;
+}
+
+html.acwing-dark-fix-enabled .form-control,
+html.acwing-dark-fix-enabled input,
+html.acwing-dark-fix-enabled textarea,
+html.acwing-dark-fix-enabled select,
+html.acwing-dark-fix-enabled .input-group-addon {
+  background-color: #101720 !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text-strong) !important;
+  box-shadow: none !important;
+}
+
+html.acwing-dark-fix-enabled .form-control:focus,
+html.acwing-dark-fix-enabled input:focus,
+html.acwing-dark-fix-enabled textarea:focus,
+html.acwing-dark-fix-enabled select:focus {
+  background-color: #121b25 !important;
+  border-color: #5d8fd7 !important;
+  color: var(--aw-text-strong) !important;
+  box-shadow: 0 0 0 2px rgba(93, 143, 215, 0.25) !important;
+}
+
+html.acwing-dark-fix-enabled input::placeholder,
+html.acwing-dark-fix-enabled textarea::placeholder {
+  color: #7f8997 !important;
+}
+
+html.acwing-dark-fix-enabled .btn-default,
+html.acwing-dark-fix-enabled .btn-primary,
+html.acwing-dark-fix-enabled .btn-success,
+html.acwing-dark-fix-enabled .btn-info,
+html.acwing-dark-fix-enabled .btn-warning,
+html.acwing-dark-fix-enabled .btn-danger,
+html.acwing-dark-fix-enabled .btn-link,
+html.acwing-dark-fix-enabled button,
+html.acwing-dark-fix-enabled input[type="button"],
+html.acwing-dark-fix-enabled input[type="submit"] {
+  border-color: var(--aw-border) !important;
+}
+
+html.acwing-dark-fix-enabled .btn-default,
+html.acwing-dark-fix-enabled .btn-link {
+  background: var(--aw-surface-2) !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .btn-default:hover,
+html.acwing-dark-fix-enabled .btn-default:focus,
+html.acwing-dark-fix-enabled .btn-link:hover,
+html.acwing-dark-fix-enabled .btn-link:focus {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled .navbar,
+html.acwing-dark-fix-enabled .navbar-default,
+html.acwing-dark-fix-enabled .navbar-fixed-top {
+  background: #111820 !important;
+  border-color: var(--aw-border-soft) !important;
+}
+
+html.acwing-dark-fix-enabled .navbar-default .navbar-brand,
+html.acwing-dark-fix-enabled .navbar-default .navbar-nav > li > a,
+html.acwing-dark-fix-enabled .navbar-default .navbar-text,
+html.acwing-dark-fix-enabled .navbar .dropdown-toggle {
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .navbar-default .navbar-brand:hover,
+html.acwing-dark-fix-enabled .navbar-default .navbar-nav > li > a:hover,
+html.acwing-dark-fix-enabled .navbar-default .navbar-nav > li > a:focus,
+html.acwing-dark-fix-enabled .navbar .dropdown-toggle:hover {
+  color: var(--aw-text-strong) !important;
+  background: var(--aw-surface-2) !important;
+}
+
+html.acwing-dark-fix-enabled .navbar-default .navbar-nav > .active > a,
+html.acwing-dark-fix-enabled .navbar-default .navbar-nav > .active > a:hover,
+html.acwing-dark-fix-enabled .navbar-default .navbar-nav > .open > a,
+html.acwing-dark-fix-enabled .navbar-default .navbar-nav > .open > a:hover {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled .dropdown-menu > li > a {
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .dropdown-menu > li > a:hover,
+html.acwing-dark-fix-enabled .dropdown-menu > li > a:focus {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled .pagination > li > a,
+html.acwing-dark-fix-enabled .pagination > li > span,
+html.acwing-dark-fix-enabled .pager li > a,
+html.acwing-dark-fix-enabled .pager li > span {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-link) !important;
+}
+
+html.acwing-dark-fix-enabled .pagination > .active > a,
+html.acwing-dark-fix-enabled .pagination > .active > span,
+html.acwing-dark-fix-enabled .pagination > li > a:hover,
+html.acwing-dark-fix-enabled .pagination > li > span:hover,
+html.acwing-dark-fix-enabled .pager li > a:hover,
+html.acwing-dark-fix-enabled .pager li > span:hover {
+  background: var(--aw-surface-3) !important;
+  border-color: #5d8fd7 !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled .problem-algorithm-tag-field-item,
+html.acwing-dark-fix-enabled .fs-se-problem-algorithm-tag-field-item,
+html.acwing-dark-fix-enabled .tag,
+html.acwing-dark-fix-enabled .badge {
+  background: #202a36 !important;
+  border-color: #3d4a5a !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .label.label-success,
+html.acwing-dark-fix-enabled .label-success.round {
+  background: var(--aw-success) !important;
+  border-color: var(--aw-success) !important;
+  color: #f4fff8 !important;
+}
+
+html.acwing-dark-fix-enabled .label.label-warning,
+html.acwing-dark-fix-enabled .label-warning.round {
+  background: var(--aw-warning) !important;
+  border-color: var(--aw-warning) !important;
+  color: #171d25 !important;
+}
+
+html.acwing-dark-fix-enabled .label.label-danger,
+html.acwing-dark-fix-enabled .label-danger.round {
+  background: var(--aw-danger) !important;
+  border-color: var(--aw-danger) !important;
+  color: #fff7f7 !important;
+}
+
+html.acwing-dark-fix-enabled span.es-search-highlight,
+html.acwing-dark-fix-enabled .fs-search-engine-auto-complete-content-field-item > .es-search-highlight {
+  background: transparent !important;
+  color: var(--aw-highlight) !important;
+}
+
+html.acwing-dark-fix-enabled .show-accepted-problems-btn {
+  color: var(--aw-muted) !important;
+}
+
+html.acwing-dark-fix-enabled .show-accepted-problems-btn:hover {
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled .fs-search-engine-info,
+html.acwing-dark-fix-enabled .fs-search-engine-auto-complete {
+  background: var(--aw-surface) !important;
+  border: 1px solid var(--aw-border) !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35) !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .fs-search-engine-info-content-field-item,
+html.acwing-dark-fix-enabled .fs-search-engine-info-hottest-content-field-item,
+html.acwing-dark-fix-enabled .fs-search-engine-info-recommen-content-field-item,
+html.acwing-dark-fix-enabled .fs-search-engine-auto-complete-content-field-item {
+  background: transparent !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .fs-search-engine-info-content-field-item {
+  background: #202a36 !important;
+}
+
+html.acwing-dark-fix-enabled .fs-search-engine-info-content-field-item:hover,
+html.acwing-dark-fix-enabled .fs-search-engine-info-hottest-content-field-item:hover,
+html.acwing-dark-fix-enabled .fs-search-engine-info-recommen-content-field-item:hover,
+html.acwing-dark-fix-enabled .fs-search-engine-auto-complete-content-field-item:hover,
+html.acwing-dark-fix-enabled .fs-search-engine-auto-complete-content-field-item-active {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled .markdown-body,
+html.acwing-dark-fix-enabled .martor-preview,
+html.acwing-dark-fix-enabled .main-martor-preview,
+html.acwing-dark-fix-enabled .comment-content,
+html.acwing-dark-fix-enabled .file-comment-content,
+html.acwing-dark-fix-enabled .discussion-comment,
+html.acwing-dark-fix-enabled .solution-content,
+html.acwing-dark-fix-enabled .problem-content,
+html.acwing-dark-fix-enabled .problem-content-section,
+html.acwing-dark-fix-enabled article,
+html.acwing-dark-fix-enabled blockquote,
+html.acwing-dark-fix-enabled pre,
+html.acwing-dark-fix-enabled code {
+  background: var(--aw-surface) !important;
+  color: var(--aw-text) !important;
+  border-color: var(--aw-border) !important;
+}
+
+html.acwing-dark-fix-enabled .markdown-body table tr,
+html.acwing-dark-fix-enabled .markdown-body table td,
+html.acwing-dark-fix-enabled .markdown-body table th {
+  background: transparent !important;
+  border-color: var(--aw-border-soft) !important;
+}
+
+html.acwing-dark-fix-enabled .markdown-body table tr:nth-child(2n) {
+  background: #151b23 !important;
+}
+
+html.acwing-dark-fix-enabled .markdown-body blockquote,
+html.acwing-dark-fix-enabled blockquote {
+  background: #151b23 !important;
+  border-left-color: #526173 !important;
+  color: var(--aw-muted) !important;
+}
+
+html.acwing-dark-fix-enabled pre,
+html.acwing-dark-fix-enabled code,
+html.acwing-dark-fix-enabled kbd,
+html.acwing-dark-fix-enabled samp {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+html.acwing-dark-fix-enabled pre,
+html.acwing-dark-fix-enabled .markdown-body pre,
+html.acwing-dark-fix-enabled .martor-preview pre,
+html.acwing-dark-fix-enabled .main-martor-preview pre,
+html.acwing-dark-fix-enabled .hljs {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03) !important;
+}
+
+html.acwing-dark-fix-enabled pre code,
+html.acwing-dark-fix-enabled .markdown-body pre code,
+html.acwing-dark-fix-enabled .martor-preview pre code,
+html.acwing-dark-fix-enabled .main-martor-preview pre code {
+  background: transparent !important;
+  border: 0 !important;
+  color: inherit !important;
+  padding: 0 !important;
+}
+
+html.acwing-dark-fix-enabled :not(pre) > code {
+  background: rgba(0, 0, 0, 0.24) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 4px !important;
+  color: var(--aw-code-string) !important;
+  padding: 0.12em 0.36em !important;
+}
+
+html.acwing-dark-fix-enabled pre::selection,
+html.acwing-dark-fix-enabled code::selection,
+html.acwing-dark-fix-enabled pre *::selection,
+html.acwing-dark-fix-enabled code *::selection {
+  background: var(--aw-code-selected-bg) !important;
+  color: #ffffff !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-keyword,
+html.acwing-dark-fix-enabled .hljs-selector-tag,
+html.acwing-dark-fix-enabled .hljs-doctag,
+html.acwing-dark-fix-enabled .hljs-name,
+html.acwing-dark-fix-enabled .hljs-strong,
+html.acwing-dark-fix-enabled .token.keyword,
+html.acwing-dark-fix-enabled .token.important,
+html.acwing-dark-fix-enabled .token.operator {
+  color: var(--aw-code-keyword) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-title,
+html.acwing-dark-fix-enabled .hljs-title.function_,
+html.acwing-dark-fix-enabled .hljs-function,
+html.acwing-dark-fix-enabled .token.function,
+html.acwing-dark-fix-enabled .token.method {
+  color: var(--aw-code-function) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-params,
+html.acwing-dark-fix-enabled .token.parameter {
+  color: var(--aw-code-param) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-string,
+html.acwing-dark-fix-enabled .hljs-regexp,
+html.acwing-dark-fix-enabled .hljs-addition,
+html.acwing-dark-fix-enabled .token.string,
+html.acwing-dark-fix-enabled .token.char,
+html.acwing-dark-fix-enabled .token.regex,
+html.acwing-dark-fix-enabled .token.inserted {
+  color: var(--aw-code-string) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-comment,
+html.acwing-dark-fix-enabled .hljs-quote,
+html.acwing-dark-fix-enabled .token.comment,
+html.acwing-dark-fix-enabled .token.prolog,
+html.acwing-dark-fix-enabled .token.doctype,
+html.acwing-dark-fix-enabled .token.cdata {
+  color: var(--aw-code-comment) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-built_in,
+html.acwing-dark-fix-enabled .hljs-type,
+html.acwing-dark-fix-enabled .hljs-class .hljs-title,
+html.acwing-dark-fix-enabled .token.class-name,
+html.acwing-dark-fix-enabled .token.builtin,
+html.acwing-dark-fix-enabled .token.boolean,
+html.acwing-dark-fix-enabled .token.constant {
+  color: var(--aw-code-type) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-attr,
+html.acwing-dark-fix-enabled .hljs-attribute,
+html.acwing-dark-fix-enabled .hljs-property,
+html.acwing-dark-fix-enabled .token.property,
+html.acwing-dark-fix-enabled .token.attr-name,
+html.acwing-dark-fix-enabled .token.selector {
+  color: var(--aw-code-property) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-number,
+html.acwing-dark-fix-enabled .hljs-literal,
+html.acwing-dark-fix-enabled .hljs-symbol,
+html.acwing-dark-fix-enabled .hljs-bullet,
+html.acwing-dark-fix-enabled .token.number,
+html.acwing-dark-fix-enabled .token.symbol,
+html.acwing-dark-fix-enabled .token.deleted {
+  color: var(--aw-code-number) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-meta,
+html.acwing-dark-fix-enabled .hljs-template-tag,
+html.acwing-dark-fix-enabled .hljs-template-variable,
+html.acwing-dark-fix-enabled .token.atrule,
+html.acwing-dark-fix-enabled .token.attr-value,
+html.acwing-dark-fix-enabled .token.punctuation {
+  color: var(--aw-code-meta) !important;
+}
+
+html.acwing-dark-fix-enabled .hljs-variable,
+html.acwing-dark-fix-enabled .hljs-subst,
+html.acwing-dark-fix-enabled .token.variable {
+  color: var(--aw-code-variable) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_editor,
+html.acwing-dark-fix-enabled .ace_scroller,
+html.acwing-dark-fix-enabled .CodeMirror,
+html.acwing-dark-fix-enabled .CodeMirror-scroll {
+  background: var(--aw-code-bg) !important;
+  color: var(--aw-code-text) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_gutter,
+html.acwing-dark-fix-enabled .CodeMirror-gutters {
+  background: rgba(0, 0, 0, 0.22) !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  color: var(--aw-code-comment) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_marker-layer .ace_selection,
+html.acwing-dark-fix-enabled .ace_marker-layer .ace_active-line,
+html.acwing-dark-fix-enabled .ace_gutter-active-line,
+html.acwing-dark-fix-enabled .CodeMirror-selected,
+html.acwing-dark-fix-enabled .CodeMirror-focused .CodeMirror-selected {
+  background: var(--aw-code-selected-bg) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_cursor,
+html.acwing-dark-fix-enabled .CodeMirror-cursor {
+  border-left-color: var(--aw-code-text) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_keyword,
+html.acwing-dark-fix-enabled .ace_storage,
+html.acwing-dark-fix-enabled .cm-keyword,
+html.acwing-dark-fix-enabled .cm-operator {
+  color: var(--aw-code-keyword) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_string,
+html.acwing-dark-fix-enabled .cm-string,
+html.acwing-dark-fix-enabled .cm-string-2 {
+  color: var(--aw-code-string) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_comment,
+html.acwing-dark-fix-enabled .cm-comment {
+  color: var(--aw-code-comment) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_constant.ace_numeric,
+html.acwing-dark-fix-enabled .cm-number,
+html.acwing-dark-fix-enabled .cm-atom {
+  color: var(--aw-code-number) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_support.ace_function,
+html.acwing-dark-fix-enabled .ace_entity.ace_name.ace_function,
+html.acwing-dark-fix-enabled .cm-def,
+html.acwing-dark-fix-enabled .cm-variable-2,
+html.acwing-dark-fix-enabled .cm-variable-3 {
+  color: var(--aw-code-function) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_support.ace_type,
+html.acwing-dark-fix-enabled .ace_constant.ace_language,
+html.acwing-dark-fix-enabled .cm-builtin,
+html.acwing-dark-fix-enabled .cm-tag,
+html.acwing-dark-fix-enabled .cm-link {
+  color: var(--aw-code-type) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_variable,
+html.acwing-dark-fix-enabled .ace_identifier,
+html.acwing-dark-fix-enabled .cm-variable {
+  color: var(--aw-code-variable) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_entity.ace_other.ace_attribute-name,
+html.acwing-dark-fix-enabled .cm-property,
+html.acwing-dark-fix-enabled .cm-attribute {
+  color: var(--aw-code-property) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_meta,
+html.acwing-dark-fix-enabled .ace_preprocessor,
+html.acwing-dark-fix-enabled .cm-meta,
+html.acwing-dark-fix-enabled .cm-qualifier {
+  color: var(--aw-code-meta) !important;
+}
+
+html.acwing-dark-fix-enabled .ace_tooltip,
+html.acwing-dark-fix-enabled .tooltip-inner {
+  background: #101720 !important;
+  color: var(--aw-text-strong) !important;
+  border-color: var(--aw-border) !important;
+}
+
+html.acwing-dark-fix-enabled .ui-widget-content,
+html.acwing-dark-fix-enabled .ui-menu,
+html.acwing-dark-fix-enabled .ui-state-default,
+html.acwing-dark-fix-enabled .ui-widget-header {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .ui-state-active,
+html.acwing-dark-fix-enabled .ui-menu-item-wrapper:hover {
+  background: var(--aw-surface-3) !important;
+  color: var(--aw-text-strong) !important;
+}
+
+html.acwing-dark-fix-enabled .fs-gui-taskbar,
+html.acwing-dark-fix-enabled .fs-gui-taskbar-body,
+html.acwing-dark-fix-enabled .fs-gui-taskbar-begin-menu,
+html.acwing-dark-fix-enabled .ac-chat-list,
+html.acwing-dark-fix-enabled .ac-chat-list-body,
+html.acwing-dark-fix-enabled .ac-chat-content,
+html.acwing-dark-fix-enabled .ac-chat-content-message-body,
+html.acwing-dark-fix-enabled .ac-chat-content-message-body-history,
+html.acwing-dark-fix-enabled .ac-chat-content-message-body-edit-field {
+  background: var(--aw-surface) !important;
+  border-color: var(--aw-border) !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled .ac-chat-list-body-item:hover,
+html.acwing-dark-fix-enabled .ac-chat-list-body-item-menu,
+html.acwing-dark-fix-enabled .ac-chat-content-message-body-history-message > .receive-text {
+  background: var(--aw-surface-2) !important;
+  color: var(--aw-text) !important;
+}
+
+html.acwing-dark-fix-enabled ::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+html.acwing-dark-fix-enabled ::-webkit-scrollbar-track {
+  background: var(--aw-bg) !important;
+}
+
+html.acwing-dark-fix-enabled ::-webkit-scrollbar-thumb {
+  background: #384555 !important;
+  border: 3px solid var(--aw-bg) !important;
+  border-radius: 10px;
+}
+
+html.acwing-dark-fix-enabled ::-webkit-scrollbar-thumb:hover {
+  background: #4a5a6d !important;
+}
